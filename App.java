@@ -1,5 +1,3 @@
-package com.example;
-
 import ai.djl.ModelException;
 import ai.djl.inference.Predictor;
 import ai.djl.modality.Classifications;
